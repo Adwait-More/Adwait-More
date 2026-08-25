@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  🎮 Computer Engineering student focused on <b>Game Development</b>, <b>Graphics Programming</b>, and <b>System Design</b>.<br>
-  🛠️ I build gameplay mechanics, procedural tools, and physics-driven systems in Unity and C#.<br>
-  🌱 Currently exploring HLSL shaders and low-level rendering pipelines.
+   Computer Engineering student focused on <b>Game Development</b>, <b>Graphics Programming</b>, and <b>System Design</b>.<br>
+   I build gameplay mechanics, procedural tools, and physics-driven systems in Unity and C#.<br>
+   Currently exploring HLSL shaders and low-level rendering pipelines.
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@
 
 ---
 
-### 🚀 Featured Repositories
+###  Featured Repositories
 
 | Project | Description | Tech / Stack | Links |
 |---|---|---|---|
@@ -46,27 +46,15 @@
 
 ---
 
-### 📊 GitHub Activity & Metrics
+###  GitHub Activity & Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adwait-More&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="48%" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=Adwait-More&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adwait-More&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adwait-More&theme=tokyo-night&hide_border=true&area=true" width="48%" alt="Activity Graph" />
-</p>
-
----
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Adwait-More&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
+  <img src="https://github-readme-stats.shion.dev/api?username=Adwait-More&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Adwait-More&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
 </p>
 
 <br>
 
 <p align="center">
-  <i>⭐️ From <a href="https://github.com/Adwait-More">Adwait-More</a> — thanks for stopping by!</i>
+  <i> From <a href="https://github.com/Adwait-More">Adwait-More</a> — thanks for stopping by!</i>
 </p>
