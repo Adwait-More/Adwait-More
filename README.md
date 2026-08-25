@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Adwait+More;Indie+Game+Dev+%26+Computer+Engineer;Building+Interactive+Worlds+%26+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Adwait+More;Indie+Game+Dev+%26+Computer+Engineer; Building+Interactive+Worlds+%26+Systems" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-Contact_Me-1a1b26?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" /></a>
-  <a href="https://linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-Connect-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" /></a>
+  <a href="mailto:adwaitmore2009@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-1a1b26?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/adwait-more28/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" /></a>
 </p>
 
 ---
@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,cpp,c,python,unity,blender,git,github,vscode,visualstudio,pr,ae&perline=6" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=cs,cpp,c,unity,blender,git,github,vscode,visualstudio&perline=6" alt="Tech Stack" />
   </a>
 </p>
 
@@ -42,12 +42,12 @@
 ### 📊 GitHub Activity & Metrics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adwait-More&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="48%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Adwait-More&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="48%" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adwait-More&theme=tokyonight&hide_border=true" width="48%" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adwait-More&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Adwait-More&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adwait-More&theme=tokyo-night&hide_border=true&area=true" width="48%" alt="Activity Graph" />
 </p>
 
